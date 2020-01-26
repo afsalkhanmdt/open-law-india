@@ -22,15 +22,16 @@ TABLE
 18. Uttar Pradesh ... 31
 19. Uttarakhand ... 3
 20. West Bengal ... 16
-21. Jammu and Kashmir ... 4
-22. Nagaland ... 1
-23. Himachal Pradesh ... 3
-24. Manipur ... 1
-25. Tripura ... 1
-26. Meghalaya ... 1
-27. Sikkim ... 1
-28. Mizoram ... 1
-29. Arunachal Pradesh ... 1
-30. Delhi ... 3
-31. Puducherry ... 1
+** * * * ... *
+21. Nagaland ... 1
+22. Himachal Pradesh ... 3
+23. Manipur ... 1
+24. Tripura ... 1
+25. Meghalaya ... 1
+26. Sikkim ... 1
+27. Mizoram ... 1
+28. Arunachal Pradesh ... 1
+29. Delhi ... 3
+30. Puducherry ... 1
+31. Jammu and Kashmir ... 4
 Total 233
