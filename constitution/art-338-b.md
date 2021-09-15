@@ -19,4 +19,5 @@
 (d) requisitioning any public record or copy thereof from any court or office;
 (e) issuing commissions for the examination of witnesses and documents;
 (f) any other matter which the President may by rule, determine.
-(9) The Union and every State Government shall consult the Commission on all major policy matters affecting the socially and educationally backward classes.
+(9) The Union and every State Government shall consult the Commission on all major policy matters affecting the socially and educationally backward classes:
+Provided that nothing in this clause shall apply for the purposes of clause (3) of article 342A.
