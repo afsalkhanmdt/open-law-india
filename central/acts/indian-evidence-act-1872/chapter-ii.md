@@ -1,1 +1,0 @@
-# Chapter II. OF THE RELEVANCY OF FACTS
