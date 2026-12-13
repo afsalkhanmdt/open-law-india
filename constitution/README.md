@@ -1,6 +1,6 @@
 # The Constitution of India
 
-COI · 1 versions, from 2024-05-01 (latest in force: 2024-05-01) · <https://legislative.gov.in/constitution-of-india/>
+COI · 6 versions, from 2016-09-16 (latest in force: 2024-05-01) · <https://legislative.gov.in/constitution-of-india/>
 
 Checked on 10 December 2026 against the Constitution of India as on 1 May 2026 (Legislative
 Department, sha256 4c8e93689ec245e26db08e22b5ff3ad645c98736f0e5b7c8b6638acd7861f85b): its Preamble
@@ -8,6 +8,25 @@ and articles read as the 2024 text does, apart from footnote marks, the heading 
 Laws" before article 31, and one slip of the print (article 320(3) loses the words "Commission, as
 the case may be, shall be consulted--" at a page break). No amendment came into force between the
 two editions, so the version in force from 2024-05-01 is also the text of 1 May 2026.
+
+Versions in this record, by the day each took effect (`tools/on.py`):
+
+- 2016-09-16 to 2018-08-10: oldest version available here, from the edition as on 31 July 2018 (6f8282f00183)
+- 2018-08-15 to 2019-01-13: the Constitution (One Hundred and Second Amendment) Act, 2018 (7154013d8628)
+- 2019-01-14 to 2019-10-30: the Constitution (One Hundred and Third Amendment) Act, 2019 (10e2cd11aeca)
+- 2020-01-26 to 2021-09-14: the edition as on 9 September 2020: the Jammu and Kashmir Reorganisation Act, 2019, the Constitution (One Hundred and Fourth Amendment) Act, 2019 and the Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019 (26be3db829c7)
+- 2021-09-15 to 2024-04-30: the Constitution (One Hundred and Fifth Amendment) Act, 2021 (e3a109a64f58)
+- from 2024-05-01: the edition as on 1 May 2024 (a0c2eb50e7ee, restored at the tip by 2167b58cdb04)
+
+The five versions before 2024-05-01 were found after the 2024 text was published: they are
+back-filled as labelled corrections (`Kind: correction`) for 2016-09-16..2024-04-30, built back from
+the 2024 text one amending law at a time and read against the official editions of 31 July 2018, 1
+April 2019, 9 September 2020, 9 December 2020, 26 November 2021 and May 2022. The days 2018-08-11 to
+2018-08-14 (the editions give two days for the One Hundred and Second Amendment) and 2019-10-31 to
+2020-01-25 (no edition between three laws that change the First Schedule) are not given. The One
+Hundred and Sixth Amendment, which the 2024 edition prints with "date yet to be notified", is in the
+text only from 2024-05-01. The back-filled versions hold the English text only; `hi/` is the Hindi
+text as on 1 May 2024. The table is for the text in force now and is unchanged.
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

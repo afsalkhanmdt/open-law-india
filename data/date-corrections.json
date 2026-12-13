@@ -132,6 +132,94 @@
    "supersedes": "none",
    "kind": "redate",
    "written": "2026-11-23"
+  },
+  {
+   "act": "constitution",
+   "correction": "6f8282f00183c596eb5b85361283713048c6662c",
+   "corrects": "2016-09-16..2018-08-10",
+   "evidence": "the latest w.e.f. day printed in the edition as on 31 July 2018 (One Hundred and First Amendment, 16-9-2016)",
+   "in_force": "2016-09-16",
+   "kind": "backfill",
+   "reason": "earlier version found later: oldest version available here, from the edition as on 31 July 2018; main had only the version in force from 2024-05-01",
+   "supersedes": "none",
+   "written": "2026-12-13"
+  },
+  {
+   "act": "constitution",
+   "correction": "7154013d862883956ba554fe03631b1ad00df4ae",
+   "corrects": "2018-08-15..2019-01-13",
+   "evidence": "w.e.f. 15-8-2018 (editions of 2021, 2022, 2024; the 2019 and 2020 editions print 11-8-2018)",
+   "in_force": "2018-08-15",
+   "kind": "backfill",
+   "reason": "earlier version found later: the Constitution (One Hundred and Second Amendment) Act, 2018; main had only the version in force from 2024-05-01",
+   "supersedes": "none",
+   "written": "2026-12-13"
+  },
+  {
+   "act": "constitution",
+   "correction": "10e2cd11aecae5429f69eb0fbd908333219da2cb",
+   "corrects": "2019-01-14..2019-10-30",
+   "evidence": "w.e.f. 14-1-2019 (arts. 15, 16; editions of 2019 to 2024)",
+   "in_force": "2019-01-14",
+   "kind": "backfill",
+   "reason": "earlier version found later: the Constitution (One Hundred and Third Amendment) Act, 2019; main had only the version in force from 2024-05-01",
+   "supersedes": "none",
+   "written": "2026-12-13"
+  },
+  {
+   "act": "constitution",
+   "correction": "26be3db829c76fc22ce3da4e7374eb67d9405225",
+   "corrects": "2020-01-26..2021-09-14",
+   "evidence": "w.e.f. 26-1-2020 (art. 240(1), the merger Act; edition as on 9 September 2020)",
+   "in_force": "2020-01-26",
+   "kind": "backfill",
+   "reason": "earlier version found later: the edition as on 9 September 2020: the Jammu and Kashmir Reorganisation Act, 2019, the Constitution (One Hundred and Fourth Amendment) Act, 2019 and the Dadra and Nagar Haveli and Daman and Diu (Merger of Union territories) Act, 2019; main had only the version in force from 2024-05-01",
+   "supersedes": "none",
+   "written": "2026-12-13"
+  },
+  {
+   "act": "constitution",
+   "correction": "e3a109a64f58b367ebd940df83c1d673b13ad438",
+   "corrects": "2021-09-15..2024-04-30",
+   "evidence": "w.e.f. 15-9-2021 (arts. 338B, 342A, 366; editions of 2021, 2022, 2024)",
+   "in_force": "2021-09-15",
+   "kind": "backfill",
+   "reason": "earlier version found later: the Constitution (One Hundred and Fifth Amendment) Act, 2021; main had only the version in force from 2024-05-01",
+   "supersedes": "none",
+   "written": "2026-12-13"
+  },
+  {
+   "act": "constitution",
+   "correction": "2167b58cdb04f7078c89957292c8228c937819a1",
+   "corrects": "2024-05-01..",
+   "evidence": "the words of a0c2eb50e7ee and its corrections, unchanged",
+   "in_force": "2024-05-01",
+   "kind": "restore",
+   "reason": "the text in force now, restored at the tip after the corrections to earlier versions",
+   "supersedes": "a0c2eb50e7ee6c2a14fe24e39eec197c76d3b045",
+   "written": "2026-12-13"
+  },
+  {
+   "act": "central/acts/indian-evidence-act-1872",
+   "correction": "40120970ff941277adf8c55652fe0c67459930e1",
+   "corrects": "2019-10-31..2024-06-30",
+   "evidence": "the latest amendment the India Code text names: Act 34 of 2019, w.e.f. 31-10-2019",
+   "in_force": "2019-10-31",
+   "kind": "backfill",
+   "reason": "Act not held: its text as last amended, before its repeal",
+   "supersedes": "none",
+   "written": "2026-12-13"
+  },
+  {
+   "act": "central/acts/indian-evidence-act-1872",
+   "correction": "134b51bbbae4a0342e12f87ae0fc57e3991e9b4b",
+   "corrects": "2024-07-01..",
+   "evidence": "Bharatiya Sakshya Adhiniyam, 2023, s. 170(1); in force 2024-07-01 (S.O. 849(E))",
+   "in_force": "2024-07-01",
+   "kind": "repeal",
+   "reason": "repealed: the back-filled files removed at the tip",
+   "supersedes": "none",
+   "written": "2026-12-13"
   }
  ]
 }
