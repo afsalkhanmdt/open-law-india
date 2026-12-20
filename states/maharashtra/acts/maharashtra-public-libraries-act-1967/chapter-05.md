@@ -1,3 +1,0 @@
-# Chapter V
-
-LIBRARY COMMITTEES.

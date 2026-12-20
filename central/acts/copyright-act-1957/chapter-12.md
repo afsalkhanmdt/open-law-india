@@ -1,3 +1,0 @@
-# Chapter XII
-
-CIVIL REMEDIES

@@ -1,3 +1,0 @@
-# Chapter X
-
-COMMUNITY MEDIATION

@@ -1,3 +1,0 @@
-# Chapter II
-
-THE NATURE OF PARTNERSHIP

@@ -1,3 +1,0 @@
-# Chapter V
-
-INQUIRY INTO COMPLAINT

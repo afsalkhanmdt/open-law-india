@@ -1,3 +1,0 @@
-# Chapter XIV
-
-BUILDING REGULATIONS

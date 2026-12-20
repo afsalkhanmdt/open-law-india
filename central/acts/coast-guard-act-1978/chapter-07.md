@@ -1,3 +1,0 @@
-# Chapter VII
-
-COAST GUARD COURTS

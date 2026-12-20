@@ -1,3 +1,0 @@
-# Chapter VI
-
-REGIONAL COUNCILS

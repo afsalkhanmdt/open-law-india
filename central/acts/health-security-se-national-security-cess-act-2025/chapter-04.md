@@ -1,3 +1,0 @@
-# Chapter IV
-
-REGISTRATION AND RETURNS

@@ -1,3 +1,0 @@
-# Chapter II
-
-CONSTITUTION AND FUNCTIONS OF THE DISTRICT PLANNING COMMITTEE Constitution of District Planning

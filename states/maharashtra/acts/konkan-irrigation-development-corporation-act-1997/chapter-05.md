@@ -1,3 +1,0 @@
-# Chapter V
-
-ACQUISITION OF LAND

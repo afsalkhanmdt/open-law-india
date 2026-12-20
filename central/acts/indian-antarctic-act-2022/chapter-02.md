@@ -1,3 +1,0 @@
-# Chapter II
-
-REQUIREMENT AS TO PERMIT

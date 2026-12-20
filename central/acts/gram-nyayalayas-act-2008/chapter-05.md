@@ -1,3 +1,0 @@
-# Chapter V
-
-PROCEDURE IN CIVIL CASES

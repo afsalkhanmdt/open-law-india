@@ -1,3 +1,0 @@
-# Chapter VIII
-
-PENALTIES AND PROCEDURE.

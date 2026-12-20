@@ -1,3 +1,0 @@
-# Chapter IX
-
-COMMITTEES AND COUNCILS

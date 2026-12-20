@@ -1,3 +1,0 @@
-# Chapter VII
-
-ZERO RATED SUPPLY

@@ -1,3 +1,0 @@
-# Chapter X
-
-FINANCE, ACCOUNTS AND BUDGET

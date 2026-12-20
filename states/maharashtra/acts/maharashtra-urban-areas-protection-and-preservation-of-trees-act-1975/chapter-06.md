@@ -1,3 +1,0 @@
-# Chapter VI
-
-FINANCE, BUDGET AND ACCOUNTS

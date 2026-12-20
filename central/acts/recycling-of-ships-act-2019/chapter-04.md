@@ -1,3 +1,0 @@
-# Chapter IV
-
-SHIP RECYCLING FACILITY

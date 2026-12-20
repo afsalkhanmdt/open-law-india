@@ -1,3 +1,0 @@
-# Chapter IV
-
-APPROPRIATE AUTHORITY

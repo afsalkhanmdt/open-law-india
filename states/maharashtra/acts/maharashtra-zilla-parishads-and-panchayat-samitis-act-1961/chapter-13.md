@@ -1,3 +1,0 @@
-# Chapter XIII
-
-SANITARY AND OTHER POWERS.

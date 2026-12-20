@@ -1,3 +1,0 @@
-# Chapter II
-
-SURVEY OF WAKFS

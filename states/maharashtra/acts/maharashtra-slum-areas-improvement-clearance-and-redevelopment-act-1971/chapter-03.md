@@ -1,3 +1,0 @@
-# Chapter III
-
-SLUM IMPROVEMENT

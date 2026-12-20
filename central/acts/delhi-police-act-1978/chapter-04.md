@@ -1,3 +1,0 @@
-# Chapter IV
-
-POLICE REGULATIONS

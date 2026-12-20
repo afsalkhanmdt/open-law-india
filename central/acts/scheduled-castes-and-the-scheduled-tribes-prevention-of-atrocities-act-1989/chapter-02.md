@@ -1,3 +1,0 @@
-# Chapter II
-
-OFFENCES OF ATROCITIES

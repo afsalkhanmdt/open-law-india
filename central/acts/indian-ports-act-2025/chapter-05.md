@@ -1,3 +1,0 @@
-# Chapter V
-
-ADJUDICATION OF DISPUTES

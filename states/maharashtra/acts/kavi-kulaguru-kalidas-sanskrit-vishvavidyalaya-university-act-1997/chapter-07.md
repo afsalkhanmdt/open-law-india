@@ -1,3 +1,0 @@
-# Chapter VII
-
-SAMITIS (COMMITTEES)

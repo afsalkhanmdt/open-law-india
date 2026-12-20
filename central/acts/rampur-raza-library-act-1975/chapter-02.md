@@ -1,3 +1,0 @@
-# Chapter II
-
-RAMPUR RAZA LIBRARY BOARD

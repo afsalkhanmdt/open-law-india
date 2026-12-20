@@ -1,3 +1,0 @@
-# Chapter XXVIII
-
-CONTROL.

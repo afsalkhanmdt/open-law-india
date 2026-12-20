@@ -1,3 +1,0 @@
-# Chapter XIII
-
-CONTROL

@@ -1,3 +1,0 @@
-# Chapter II
-
-ESTABLISHMENT OF MINTS

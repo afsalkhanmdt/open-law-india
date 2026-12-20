@@ -1,3 +1,0 @@
-# Chapter IV
-
-OFFICERS OF THE INSTITUTE

@@ -1,3 +1,0 @@
-# Chapter II
-
-INCIDENCE OF TAX
