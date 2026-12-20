@@ -1,3 +1,0 @@
-# Chapter III
-
-ADVANCE DIRECTIVE

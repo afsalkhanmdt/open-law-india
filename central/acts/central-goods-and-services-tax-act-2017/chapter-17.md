@@ -1,3 +1,0 @@
-# Chapter XVII
-
-ADVANCE RULING

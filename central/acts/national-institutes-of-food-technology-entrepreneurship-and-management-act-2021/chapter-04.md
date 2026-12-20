@@ -1,3 +1,0 @@
-# Chapter IV
-
-THE COUNCIL

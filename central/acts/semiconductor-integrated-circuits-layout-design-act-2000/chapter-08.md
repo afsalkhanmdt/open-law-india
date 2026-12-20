@@ -1,3 +1,0 @@
-# Chapter VIII
-
-APPELLATE BOARD

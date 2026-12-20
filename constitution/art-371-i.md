@@ -1,2 +1,0 @@
-# Art. 371-I
-371-I. Special provision with respect to the State of Goa.-- Notwithstanding anything in this Constitution, the Legislative Assembly of the State of Goa shall consist of not less than thirty members.

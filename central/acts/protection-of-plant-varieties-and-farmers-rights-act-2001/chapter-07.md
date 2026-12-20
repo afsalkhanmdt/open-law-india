@@ -1,3 +1,0 @@
-# Chapter VII
-
-COMPULSORY LICENCE

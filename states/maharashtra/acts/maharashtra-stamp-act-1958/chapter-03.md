@@ -1,3 +1,0 @@
-# Chapter III
-
-ADJUDICATION AS TO STAMPS

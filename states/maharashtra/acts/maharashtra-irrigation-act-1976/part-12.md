@@ -1,3 +1,0 @@
-# Part XII
-
-MISCELLANEOUS

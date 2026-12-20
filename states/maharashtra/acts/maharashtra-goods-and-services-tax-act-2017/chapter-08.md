@@ -1,3 +1,0 @@
-# Chapter VIII
-
-ACCOUNTS AND RECORDS

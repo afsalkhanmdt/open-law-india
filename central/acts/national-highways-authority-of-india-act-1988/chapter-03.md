@@ -1,3 +1,0 @@
-# Chapter III
-
-PROPERTY AND CONTRACTS

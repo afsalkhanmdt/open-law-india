@@ -1,3 +1,0 @@
-# Chapter VII
-
-PROCEDURE AND APPEAL

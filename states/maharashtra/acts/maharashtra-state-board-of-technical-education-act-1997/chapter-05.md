@@ -1,3 +1,0 @@
-# Chapter V
-
-FUND, FINANCE, ACCOUNTS AND AUDIT

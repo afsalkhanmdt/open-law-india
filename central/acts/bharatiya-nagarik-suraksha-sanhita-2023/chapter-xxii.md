@@ -1,1 +1,0 @@
-# Chapter XXII. SUMMARY TRIALS

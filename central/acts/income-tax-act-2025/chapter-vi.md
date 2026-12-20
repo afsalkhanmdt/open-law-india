@@ -1,1 +1,0 @@
-# Chapter VI. AGGREGATION OF INCOME

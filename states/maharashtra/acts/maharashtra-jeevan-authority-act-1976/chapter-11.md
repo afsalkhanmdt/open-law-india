@@ -1,3 +1,0 @@
-# Chapter XI
-
-RULES, REGULATIONS AND BYE-LAWS.

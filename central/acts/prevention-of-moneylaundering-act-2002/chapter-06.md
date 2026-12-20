@@ -1,3 +1,0 @@
-# Chapter VI
-
-APPELLATE TRIBUNAL

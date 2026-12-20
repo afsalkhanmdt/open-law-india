@@ -1,3 +1,0 @@
-# Chapter II
-
-GRAM NYAYALAYA

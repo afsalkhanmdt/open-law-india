@@ -1,3 +1,0 @@
-# Chapter VI
-
-LOK ADALATS

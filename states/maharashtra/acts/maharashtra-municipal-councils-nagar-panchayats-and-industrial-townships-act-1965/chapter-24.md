@@ -1,3 +1,0 @@
-# Chapter XXIV
-
-RULES AND BY-LAWS

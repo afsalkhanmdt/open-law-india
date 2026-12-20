@@ -1,3 +1,0 @@
-# Chapter X
-
-WINDING UP OF CHITS

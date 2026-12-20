@@ -1,3 +1,0 @@
-# Chapter II
-
-INCIDENCE AND LEVY OF TAX

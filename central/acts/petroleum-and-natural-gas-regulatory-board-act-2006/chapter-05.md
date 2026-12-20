@@ -1,3 +1,0 @@
-# Chapter V
-
-SETTLEMENT OF DISPUTES

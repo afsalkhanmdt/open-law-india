@@ -1,3 +1,0 @@
-# Chapter VIII
-
-ANALYSIS OF FOOD

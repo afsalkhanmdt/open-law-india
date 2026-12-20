@@ -1,3 +1,0 @@
-# Chapter VIIT
-
-JUDICIAL PROCEEDINGS

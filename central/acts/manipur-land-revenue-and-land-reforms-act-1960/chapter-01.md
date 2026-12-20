@@ -1,3 +1,0 @@
-# Part I
-
-CHAPTER I.—PRELIMINARY

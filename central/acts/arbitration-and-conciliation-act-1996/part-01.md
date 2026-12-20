@@ -1,3 +1,0 @@
-# Part I
-
-ARBITRATION

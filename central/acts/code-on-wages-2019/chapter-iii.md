@@ -1,1 +1,0 @@
-# Chapter III. PAYMENT OF WAGES

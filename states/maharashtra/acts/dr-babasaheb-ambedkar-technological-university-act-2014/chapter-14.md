@@ -1,3 +1,0 @@
-# Chapter XIV
-
-TRANSITORY PROVISIONS

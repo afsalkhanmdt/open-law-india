@@ -1,3 +1,0 @@
-# Chapter XIV
-
-MISCELLANEOUS.

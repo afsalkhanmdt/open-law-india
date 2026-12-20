@@ -1,3 +1,0 @@
-# Chapter IV
-
-PENALTIES AND PROCEDURE

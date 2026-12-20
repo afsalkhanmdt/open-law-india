@@ -1,3 +1,0 @@
-# Chapter X
-
-OFFENCES AND PUNISHMENTS

@@ -1,3 +1,0 @@
-# Chapter XI
-
-TRANSITORY PROVISIONS

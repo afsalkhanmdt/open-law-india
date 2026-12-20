@@ -1,3 +1,0 @@
-# Chapter VII
-
-OFFENCE AND PROCEDURE

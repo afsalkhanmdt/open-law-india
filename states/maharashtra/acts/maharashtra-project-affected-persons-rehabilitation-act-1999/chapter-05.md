@@ -1,3 +1,0 @@
-# Chapter V
-
-REPEAL AND SAVING

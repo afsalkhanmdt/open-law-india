@@ -1,3 +1,0 @@
-# Chapter VII
-
-BORROWING POWERS OF BOARD

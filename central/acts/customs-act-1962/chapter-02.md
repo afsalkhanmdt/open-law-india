@@ -1,3 +1,0 @@
-# Chapter II
-
-OFFICERS OF CUSTOMS

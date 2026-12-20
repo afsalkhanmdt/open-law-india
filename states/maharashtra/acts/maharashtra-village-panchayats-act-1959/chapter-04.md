@@ -1,3 +1,0 @@
-# Chapter IV
-
-PANCHAYAT : ITS PROPERTY AND FUND.

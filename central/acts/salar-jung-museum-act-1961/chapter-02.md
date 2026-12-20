@@ -1,3 +1,0 @@
-# Chapter II
-
-SALAR JUNG MUSEUM BOARD

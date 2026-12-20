@@ -1,3 +1,0 @@
-# Chapter VI
-
-LOCAL AUTHORITIES

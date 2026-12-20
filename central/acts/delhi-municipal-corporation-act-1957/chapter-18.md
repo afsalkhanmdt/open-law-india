@@ -1,3 +1,0 @@
-# Chapter XVIII
-
-VITAL STATISTICS

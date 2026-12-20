@@ -1,3 +1,0 @@
-# Chapter VIII
-
-ACQUISITION OF LAND
