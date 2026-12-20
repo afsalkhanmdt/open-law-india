@@ -1,11 +1,11 @@
-# OpenLaw India
+# Temporary staging branch — do not merge
 
-An independent, public workspace for Indian legislative proposals. Citizen drafts are **not enacted legislation**.
+This branch was created as a staging workaround when GitHub's API timed out writing to the large legal archive. It is **not** the proposal workflow and must never be merged into `main`: the branch does not include the inherited legal corpus.
 
-- [Browse citizen proposals](proposals/README.md)
-- [Submit a proposal](CONTRIBUTING.md)
-- [First draft: Software Security and User Protection Bill](proposals/india/software-security-and-user-protection-bill.md)
-- [Inherited Indian law archive](https://github.com/afsalkhanmdt/open-law-india/tree/main) (separate `main` branch, unchanged)
-- [Upstream legal archive](https://github.com/lexifina/india-law)
+[The original archive on main](https://github.com/afsalkhanmdt/open-law-india/tree/main) remains unchanged and is the intended default branch.
 
-This is the citizen proposal branch, deliberately separated from archived statutory text. When contributing, select `citizen-proposals` as the pull request base. Consult [India Code](https://www.indiacode.nic.in/) for the law in force. This initiative is not affiliated with Parliament or the Government of India. Merging a citizen draft does not enact a law.
+## Intended workflow
+
+Every public legislative proposal receives its own branch based on `main` and an open pull request against `main`. Do not merge draft legislation. After official enactment, verify the official published text and commencement dates and update the pull request before merging.
+
+The [draft bill](proposals/india/software-security-and-user-protection-bill.md) and [revised contribution guide](CONTRIBUTING.md) are preserved here solely as staging material until the proper branches can be created. Do not target this temporary branch for new public submissions.
